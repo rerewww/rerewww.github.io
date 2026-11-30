@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Inflatopia — Sowoo Studio</title>
+<meta name="description" content="Inflatopia: a free single-screen arcade game by Sowoo Studio. Pump enemies up, launch them, and chain the pops.">
+<style>
+:root{color-scheme:dark}
+body{margin:0;background:#2b1a3d;color:#ffe9c7;font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans JP","Noto Sans KR","Noto Sans TC","Noto Sans Thai",sans-serif}
+main{max-width:46rem;margin:0 auto;padding:1.5rem 1.25rem 3rem}
+h1{font-size:2rem;margin:.5rem 0 .25rem}
+h2{font-size:1.15rem;margin:2rem 0 .5rem;padding-bottom:.25rem;border-bottom:1px solid #6b4a8c}
+a{color:#ffd27a}
+table{border-collapse:collapse;width:100%}
+td{border:1px solid #6b4a8c;padding:.4rem .55rem}
+tr.current td{background:#3d2856;font-weight:600}
+footer{margin-top:2rem;font-size:.85rem;opacity:.85}
+</style>
+</head>
+<body>
+<main>
+<h1>Inflatopia</h1>
+<p>A free single-screen arcade game by Sowoo Studio for iPhone. Pump enemies up like balloons, launch them, and chain the pops. No account, no server, no in-app purchases; supported by ads.</p>
+<h2>Support &amp; Privacy</h2>
+<p>Contact: <a href="mailto:sowoostudio.help@gmail.com">sowoostudio.help@gmail.com</a></p>
+<table id="langs">
+<tr data-lang="en"><td lang="en">English</td><td><a href="support/en.html">Support</a></td><td><a href="privacy/en.html">Privacy Policy</a></td></tr>
+<tr data-lang="ja"><td lang="ja">日本語</td><td><a href="support/ja.html">サポート</a></td><td><a href="privacy/ja.html">プライバシーポリシー</a></td></tr>
+<tr data-lang="ko"><td lang="ko">한국어</td><td><a href="support/ko.html">고객 지원</a></td><td><a href="privacy/ko.html">개인정보 처리방침</a></td></tr>
+<tr data-lang="zh-Hant"><td lang="zh-Hant">繁體中文</td><td><a href="support/zh-Hant.html">支援</a></td><td><a href="privacy/zh-Hant.html">隱私權政策</a></td></tr>
+<tr data-lang="de"><td lang="de">Deutsch</td><td><a href="support/de.html">Support</a></td><td><a href="privacy/de.html">Datenschutzerklärung</a></td></tr>
+<tr data-lang="fr"><td lang="fr">Français</td><td><a href="support/fr.html">Assistance</a></td><td><a href="privacy/fr.html">Politique de confidentialité</a></td></tr>
+<tr data-lang="es"><td lang="es">Español</td><td><a href="support/es.html">Soporte</a></td><td><a href="privacy/es.html">Política de privacidad</a></td></tr>
+<tr data-lang="pt-BR"><td lang="pt-BR">Português (Brasil)</td><td><a href="support/pt-BR.html">Suporte</a></td><td><a href="privacy/pt-BR.html">Política de Privacidade</a></td></tr>
+<tr data-lang="it"><td lang="it">Italiano</td><td><a href="support/it.html">Assistenza</a></td><td><a href="privacy/it.html">Informativa sulla privacy</a></td></tr>
+<tr data-lang="tr"><td lang="tr">Türkçe</td><td><a href="support/tr.html">Destek</a></td><td><a href="privacy/tr.html">Gizlilik Politikası</a></td></tr>
+<tr data-lang="id"><td lang="id">Bahasa Indonesia</td><td><a href="support/id.html">Dukungan</a></td><td><a href="privacy/id.html">Kebijakan Privasi</a></td></tr>
+<tr data-lang="th"><td lang="th">ไทย</td><td><a href="support/th.html">ฝ่ายสนับสนุน</a></td><td><a href="privacy/th.html">นโยบายความเป็นส่วนตัว</a></td></tr>
+</table>
+<footer>© 2026 Sangwoo Son · Sowoo Studio</footer>
+</main>
+<script>
+// ?lang=xx (used by the per-locale App Store marketing URLs) highlights that language and moves it to the top.
+try {
+  var l = new URLSearchParams(location.search).get('lang');
+  var row = l && document.querySelector('#langs tr[data-lang="' + l.replace(/[^A-Za-z-]/g, '') + '"]');
+  if (row) { row.className = 'current'; row.parentNode.insertBefore(row, row.parentNode.firstChild); }
+} catch (e) {}
+</script>
+</body>
+</html>
